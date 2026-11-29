@@ -840,8 +840,3 @@ a.hero-audio-service:focus-visible{outline:3px solid #d9ad54;outline-offset:3px}
 /* Mobile usability refinements */
 @media(max-width:900px){.nav-links.open{max-height:calc(100dvh - 78px);overflow-y:auto;overscroll-behavior:contain;gap:4px}.nav-links a{display:flex;align-items:center;min-height:44px;padding:10px 14px;white-space:normal}.menu-btn{min-height:44px;min-width:44px}.hero-actions .btn{min-height:44px}}
 @media(max-width:560px){.nav-links.open{max-height:calc(100dvh - 68px)}.hero-credibility-grid strong{font-size:clamp(.9rem,4.5vw,1.1rem)}.hero-credibility-grid span{overflow-wrap:anywhere}.home-media-landscape .media-row{grid-template-columns:minmax(80px,105px) 48px minmax(0,1fr);gap:6px}.home-media-landscape .media-year{min-width:0}.hero-actions .btn{max-width:100%;white-space:normal}}
-
-/* Christian-inspired sitewide footer backdrop */
-.site-footer{background-color:#071625;background-image:linear-gradient(90deg,rgba(4,16,30,.88),rgba(4,16,30,.79) 60%,rgba(4,16,30,.65)),url("assets/Sunrise%20Mountain%20Cross%20Footer%20Banner.png");background-size:cover;background-position:center;background-repeat:no-repeat}
-.site-footer .footer-simple-bottom{color:#d8dee3}
-@media(max-width:560px){.site-footer{background-position:75% center;background-image:linear-gradient(rgba(4,16,30,.83),rgba(4,16,30,.86)),url("assets/Sunrise%20Mountain%20Cross%20Footer%20Banner.png")}}
